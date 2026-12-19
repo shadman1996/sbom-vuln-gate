@@ -1,0 +1,4 @@
+requests==2.32.3
+reqeusts==2.32.3
+flask>=3.0.0
+pyyaml
